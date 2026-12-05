@@ -4,6 +4,7 @@
   "height": 1440,
   "grade": "eq=contrast=1.08:saturation=1.2:gamma=0.95,vignette=PI/6",
   "outro_freeze": 4.0,
+  "maxrate": "14M",
   "segments": [
     {"id": "hook", "in": 90.0,  "out": 94.5,  "speed": 1,
      "captions": [

@@ -212,7 +212,7 @@ fc = (
 )
 run(["ffmpeg", "-v", "error", "-stats", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-i", sfx_path,
      "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
-     "-c:v", "libx264", "-preset", "veryfast" if PREVIEW else "medium", "-crf", "26" if PREVIEW else "18", "-maxrate", "4M" if PREVIEW else cfg.get("maxrate", "20M"), "-bufsize", "8M" if PREVIEW else "40M",
+     "-c:v", "libx264", "-preset", "veryfast" if PREVIEW else "medium", "-crf", "26" if PREVIEW else "18", "-maxrate", "4M" if PREVIEW else cfg.get("maxrate", "20M"), "-bufsize", "8M" if PREVIEW else "28M",
      "-profile:v", "high", "-pix_fmt", "yuv420p",
      "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
      "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", "-t", f"{TOTAL:.3f}", out])
