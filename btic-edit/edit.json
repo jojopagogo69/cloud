@@ -1,0 +1,94 @@
+{
+  "source": "/home/user/video/src/clip.mov",
+  "width": 2560,
+  "height": 1440,
+  "grade": "eq=contrast=1.08:saturation=1.2:gamma=0.95,vignette=PI/6",
+  "outro_freeze": 4.0,
+  "segments": [
+    {"id": "hook", "in": 90.0,  "out": 94.5,  "speed": 1,
+     "captions": [
+       [0.15, 2.2, "big", "2ND TIME EVER\\NUP *BTIC*"],
+       [2.25, 4.45, "cap", "and this time I'm *NOT* holding back"]
+     ]},
+    {"id": "s1", "in": 0.0, "out": 31.0, "speed": 1,
+     "captions": [
+       [0.4, 3.2, "cap", "Okay. Bottom of *BTIC*. Run #2."],
+       [3.4, 7.0, "cap", "Run #1 was all about\\N*learning* the road."],
+       [7.2, 10.6, "cap", "This time? I actually know\\Nwhere it *goes*."],
+       [11.0, 14.0, "cap", "Look through the corner..."],
+       [14.1, 17.2, "cap", "...and the bike *follows*."],
+       [18.0, 21.8, "cap", "Smooth hands. Smooth throttle."],
+       [22.6, 26.4, "cap", "No panic. No grabbing brakes."],
+       [27.0, 30.8, "cap", "Just *RHYTHM*."]
+     ]},
+    {"id": "ff1", "in": 31.0, "out": 57.0, "speed": 3,
+     "captions": [
+       [0.3, 4.2, "cap", "Straights = *breathing room*"],
+       [4.5, 8.4, "cap", "Tighter bends coming..."]
+     ]},
+    {"id": "s2", "in": 57.0, "out": 68.0, "speed": 1,
+     "captions": [
+       [0.3, 4.8, "cap", "Trust the front tyre."],
+       [5.2, 10.7, "cap", "It grips *way* more than\\Nyour brain thinks."]
+     ]},
+    {"id": "ff2", "in": 68.0, "out": 80.0, "speed": 3,
+     "captions": [
+       [0.2, 3.9, "cap", "Okay. *THIS* next part..."]
+     ]},
+    {"id": "s3", "in": 80.0, "out": 113.0, "speed": 1,
+     "captions": [
+       [0.3, 3.6, "cap", "...is my *favourite* bit of BTIC."],
+       [4.2, 7.8, "cap", "Tip it in."],
+       [9.0, 11.6, "big", "LEAN."],
+       [11.7, 14.8, "big", "*DEEPER.*"],
+       [16.6, 20.0, "cap", "Okay that one felt *GOOD*."],
+       [21.0, 24.8, "cap", "Eyes up. Find the exit."],
+       [25.6, 29.0, "cap", "Pick it up. *Next one.*"],
+       [29.4, 32.8, "cap", "This is why I came *back*."]
+     ]},
+    {"id": "ff3", "in": 113.0, "out": 160.0, "speed": 3,
+     "captions": [
+       [0.3, 5.0, "cap", "*Flow mode:* ON"],
+       [5.5, 10.5, "cap", "Not chasing speed."],
+       [10.8, 15.4, "cap", "Chasing *clean lines*."]
+     ]},
+    {"id": "s4", "in": 168.0, "out": 180.0, "speed": 1,
+     "captions": [
+       [0.2, 3.6, "cap", "Blind corners up here."],
+       [3.9, 7.6, "cap", "You *never* know what's\\Naround them."],
+       [8.0, 11.8, "cap", "So ride your own pace."]
+     ]},
+    {"id": "ff4", "in": 180.0, "out": 207.0, "speed": 3,
+     "captions": [
+       [0.3, 4.4, "cap", "Section 3."],
+       [4.6, 8.8, "cap", "Getting *comfortable* now."]
+     ]},
+    {"id": "s5", "in": 207.0, "out": 239.0, "speed": 1,
+     "captions": [
+       [0.5, 4.0, "cap", "Run #1 me could *never*."],
+       [5.0, 8.6, "cap", "Lean angle feeling right."],
+       [9.6, 13.0, "cap", "Body loose. Bike settled."],
+       [16.0, 19.4, "big", "*COMMIT.*"],
+       [20.5, 24.0, "cap", "Hold the line..."],
+       [24.4, 28.0, "cap", "...and *drive* out."],
+       [28.6, 31.8, "cap", "Nearly at the top."]
+     ]},
+    {"id": "ff5", "in": 239.0, "out": 312.0, "speed": 3.5,
+     "captions": [
+       [0.3, 5.5, "cap", "Village section."],
+       [5.8, 11.0, "cap", "Easy throttle.\\N*Respect the locals.*"],
+       [11.5, 15.8, "cap", "Weather's turning..."],
+       [16.0, 20.6, "cap", "Last stretch. *Let's finish it.*"]
+     ]},
+    {"id": "s6", "in": 312.0, "out": 335.3, "speed": 1,
+     "captions": [
+       [0.3, 3.8, "cap", "Last few bends."],
+       [4.2, 8.0, "cap", "Make 'em *count*."],
+       [13.6, 16.8, "big", "ONE. MORE."],
+       [17.4, 21.0, "cap", "And that's Run #2... *DONE.*"],
+       [21.2, 23.3, "cap", "Better than Run #1?"],
+       [23.3, 27.3, "big", "RATE MY LINES\\N*1 - 10*"],
+       [23.6, 27.3, "small", "Comment below  •  Run #3 next?"]
+     ]}
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "short",
+  "out": "BTIC_run2_SHORT_1080x1920.mp4",
+  "source": "/home/user/video/src/clip.mov",
+  "width": 1080,
+  "height": 1920,
+  "pre_vf": "crop=1215:2160:(iw-1215)/2:0",
+  "text_scale": 0.62,
+  "cap_margin": 560,
+  "small_margin": 700,
+  "grade": "eq=contrast=1.08:saturation=1.2:gamma=0.95,vignette=PI/6",
+  "outro_freeze": 3.0,
+  "segments": [
+    {"id": "corner", "in": 86.5, "out": 113.0, "speed": 1,
+     "captions": [
+       [0.1, 2.6, "big", "2ND TIME EVER\\NUP *BTIC*"],
+       [2.7, 5.4, "cap", "and this time I'm\\N*NOT* holding back"],
+       [5.4, 8.3, "big", "*DEEPER.*"],
+       [10.1, 13.5, "cap", "Okay that one\\Nfelt *GOOD*."],
+       [14.5, 18.3, "cap", "Eyes up.\\NFind the exit."],
+       [19.1, 22.5, "cap", "Pick it up.\\N*Next one.*"],
+       [22.9, 26.3, "cap", "This is why\\NI came *back*."]
+     ]},
+    {"id": "commit", "in": 216.0, "out": 232.0, "speed": 1,
+     "captions": [
+       [0.2, 3.5, "cap", "Run #1 me\\Ncould *never*."],
+       [3.8, 6.8, "cap", "Lean angle\\Nfeeling right."],
+       [7.0, 10.4, "big", "*COMMIT.*"],
+       [11.0, 14.6, "cap", "...and *drive* out."]
+     ]},
+    {"id": "finish", "in": 318.0, "out": 331.0, "speed": 1,
+     "captions": [
+       [0.3, 4.0, "cap", "Last few bends.\\NMake 'em *count*."],
+       [7.6, 10.8, "big", "ONE.\\NMORE."],
+       [11.0, 13.0, "cap", "Run #2: *DONE.*"],
+       [13.0, 16.0, "big", "RATE MY\\NLINES\\N*1 - 10*"],
+       [13.3, 16.0, "small", "Comment below"]
+     ]}
+  ]
+}
