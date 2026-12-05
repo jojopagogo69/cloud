@@ -3,34 +3,32 @@
 ## Long-form video: `BTIC_run2_1440p.mp4`
 
 **Title** (pick one; A/B test with YouTube's "Test & Compare" if you have it)
-1. My 2nd Time Ever Up BTIC… What Changed? | Triumph Street Triple Onboard
-2. I Went Back to BTIC to Fix My Riding | Run #2 Onboard
-3. Run #1 Humbled Me. Run #2 at BTIC Was Different | Pure Onboard
+1. my 2nd time ever up BTIC (way better than run 1)
+2. went back to BTIC to redeem myself | Street Triple onboard
+3. 2nd time up BTIC and i finally get it
 
 **Thumbnail:** `thumbnail.jpg` (1280×720)
 
 **Description**
 ```
-Run #2 up BTIC. My second time ever on this road.
-Run #1 was about learning where it goes. This time I focused on smooth
-inputs, eyes up, and actually finding a rhythm.
+2nd time ever riding up BTIC. first time i was lost the whole way lol,
+this time i actually kinda knew where the road went
 
-Rate my lines 1–10 in the comments 👇 Should I do Run #3?
+rate my lines 1-10 in the comments, be honest 😭 run #3 soon?
 
-0:00 The best corner (preview)
-0:04 Bottom of BTIC
-0:55 My favourite section
-1:47 Blind corners
-2:00 Section 3
-2:40 Village + last stretch
-3:01 Last few bends + finish
+0:00 the best corner
+0:04 run #2 starts
+0:55 my fav section
+1:47 blind corners
+2:00 part 3
+2:40 village + last stretch
+3:01 last few bends
 
-🏍️ Bike: Triumph Street Triple
-🎥 Camera: DJI (4K HDR)
-📍 BTIC, Malaysia
+bike: triumph street triple
+cam: dji
+📍 BTIC, malaysia
 
-Ride within your limits, stay in your lane, and respect the locals.
-Filmed on public roads. Not a guide or advice.
+ride your own pace, stay safe out there 🤙
 
 #BTIC #motorcycle #onboard #StreetTriple #Triumph #Malaysia #twisties #motovlog
 ```
@@ -43,11 +41,11 @@ BTIC, BTIC ride, BTIC onboard, Malaysia motorcycle, Malaysia twisties, Triumph S
 ## Short: `BTIC_run2_SHORT_1080x1920.mp4`
 
 **Title:** 2nd time ever up BTIC 😤 #shorts #motorcycle
-**Description:** Full onboard on my channel. Rate my lines 1–10 👇 #BTIC #StreetTriple #Malaysia #onboard
+**Description:** full run's on my channel. rate my lines 1-10 👇 #BTIC #StreetTriple #Malaysia #onboard
 Post the Short 1–2 days **after** the long video and link it to the full video (the "Related video" field), so Shorts viewers flow to the long one.
 
 ## Before you post: check these
-- **Captions are written from my read of the footage**, framed around "Run #2". Edit any line that isn't true to your experience in `edit.json` / `short.json` and re-run `python3 build.py` (or `python3 build.py --config=short.json`).
+- **Captions are your inner monologue as I imagined it from the footage** (e.g. "first time up here i was so lost lol"). Edit any line that isn't true to your experience in `edit.json` / `short.json` and re-run `python3 build.py` (or `python3 build.py --config=short.json`).
 - **Removed:** the overtake of the white SUV across the double solid line just before a blind corner (raw 2:42–2:48). Showing it invites reports and "rider is a danger" comments, and the car's plate is readable. Tell me if you want it back in (with the plate blurred).
 - **Your riding buddy's plate** is readable at the very start (0:04–0:07 of the long video). Fine if they're OK with it.
 - **Chapter times** above match the long edit. Double-check them after upload.
