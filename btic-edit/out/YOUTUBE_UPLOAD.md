@@ -1,6 +1,6 @@
 # BTIC Run #2: YouTube upload kit
 
-## Long-form video: `BTIC_run2_1440p.mp4`
+## Long-form video: `BTIC_run2_1440p.mp4` (5:36, full run at real speed, HEVC)
 
 **Title** (pick one; A/B test with YouTube's "Test & Compare" if you have it)
 1. my 2nd time ever up BTIC (way better than run 1)
@@ -18,11 +18,11 @@ rate my lines 1-10 in the comments, be honest 😭 run #3 soon?
 
 0:00 the best corner
 0:04 run #2 starts
-0:55 my fav section
-1:47 blind corners
-2:00 part 3
-2:40 village + last stretch
-3:01 last few bends
+1:20 my fav section
+2:44 blind corners
+3:23 getting into a rhythm
+4:19 houses + clouds
+5:08 last few bends
 
 bike: triumph street triple
 cam: dji
@@ -46,7 +46,7 @@ Post the Short 1–2 days **after** the long video and link it to the full video
 
 ## Before you post: check these
 - **Captions are your inner monologue as I imagined it from the footage** (e.g. "first time up here i was so lost lol"). Edit any line that isn't true to your experience in `edit.json` / `short.json` and re-run `python3 build.py` (or `python3 build.py --config=short.json`).
-- **Removed:** the overtake of the white SUV across the double solid line just before a blind corner (raw 2:42–2:48). Showing it invites reports and "rider is a danger" comments, and the car's plate is readable. Tell me if you want it back in (with the plate blurred).
+- **Removed:** the overtake of the white SUV across the double solid line just before a blind corner (raw 2:40–2:48, so there's one jump cut at 2:44). Showing it invites reports and "rider is a danger" comments, and the car's plate is readable. Tell me if you want it back in (with the plate blurred).
 - **Your riding buddy's plate** is readable at the very start (0:04–0:07 of the long video). Fine if they're OK with it.
 - **Chapter times** above match the long edit. Double-check them after upload.
 - **Bike model:** I read "Triumph" off the dash and the bike looks like a Street Triple. Correct it if it's another model.

@@ -41,11 +41,11 @@ print(f"timeline: {t:.2f}s + {FREEZE}s outro = {TOTAL:.2f}s")
 
 # ---------- 1. segments ----------
 def render_segment(i, s):
-    out = f"{WORK}/{tag}_seg{i:02d}.mkv"
-    if os.path.exists(out):
-        return out
     sp = s["speed"]
     last = i == len(segs) - 1
+    out = f"{WORK}/{tag}_seg_{s['in']}_{s['out']}_x{sp}{'_last' if last else ''}.mkv"
+    if os.path.exists(out):
+        return out
     vf = ([cfg["pre_vf"]] if cfg.get("pre_vf") else []) + [f"scale={W}:{H}:flags=lanczos", cfg["grade"]]
     af = []
     if sp != 1:
@@ -186,6 +186,9 @@ for s in segs:
     if s["speed"] != 1:
         place(s["start"] - 0.35, whoosh(0.7, 300, 4000, 0.5))           # into fast-forward
         place(s["start"] + s["dur"] - 0.3, whoosh(0.6, 3000, 300, 0.35))  # back to real time
+for a, b in zip(segs[1:], segs[2:]):
+    if abs(b["in"] - a["out"]) > 0.5:  # jump cut inside the run
+        place(b["start"] - 0.3, whoosh(0.6, 400, 3000, 0.35))
 for bt in big_times:
     if bt > 1:
         place(bt, boom(0.7, 0.55))
@@ -210,10 +213,17 @@ fc = (
     "[1:a]volume=0.9,aformat=channel_layouts=stereo[fx];"
     "[ride][fx]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]"
 )
+if cfg.get("codec") == "hevc" and not PREVIEW:
+    mr = int(cfg["maxrate"].rstrip("M")) if cfg["maxrate"].rstrip("M").isdigit() else float(cfg["maxrate"].rstrip("M"))
+    VCODEC = ["-c:v", "libx265", "-preset", "fast", "-crf", "20", "-tag:v", "hvc1",
+              "-x265-params", f"vbv-maxrate={int(mr*1000)}:vbv-bufsize={int(mr*2000)}:log-level=error"]
+else:
+    VCODEC = ["-c:v", "libx264", "-preset", "veryfast" if PREVIEW else "medium", "-crf", "26" if PREVIEW else "18",
+              "-maxrate", "4M" if PREVIEW else cfg.get("maxrate", "20M"), "-bufsize", "8M" if PREVIEW else "28M",
+              "-profile:v", "high"]
 run(["ffmpeg", "-v", "error", "-stats", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-i", sfx_path,
      "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
-     "-c:v", "libx264", "-preset", "veryfast" if PREVIEW else "medium", "-crf", "26" if PREVIEW else "18", "-maxrate", "4M" if PREVIEW else cfg.get("maxrate", "20M"), "-bufsize", "8M" if PREVIEW else "28M",
-     "-profile:v", "high", "-pix_fmt", "yuv420p",
+     *VCODEC, "-pix_fmt", "yuv420p",
      "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709",
-     "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", "-t", f"{TOTAL:.3f}", out])
+     "-c:a", "aac", "-b:a", cfg.get("abr", "320k"), "-movflags", "+faststart", "-t", f"{TOTAL:.3f}", out])
 print("DONE", out)
