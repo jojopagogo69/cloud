@@ -10,31 +10,14 @@
   "small_margin": 700,
   "grade": "eq=contrast=1.08:saturation=1.2:gamma=0.95,vignette=PI/6",
   "outro_freeze": 3.0,
+  "tag_after_hook": false,
   "segments": [
-    {"id": "corner", "in": 86.5, "out": 113.0, "speed": 1,
+    {"id": "climb", "in": 80.0, "out": 136.0, "speed": 1,
      "captions": [
-       [0.1, 2.6, "big", "2ND TIME EVER\\NUP *BTIC*"],
-       [2.7, 5.4, "cap", "ok this time i'm\\N*actually* sending it"],
-       [5.4, 8.3, "big", "*LOWER*"],
-       [10.1, 13.5, "cap", "yo that\\Nwas *clean*"],
-       [14.5, 18.3, "cap", "eyes up\\Neyes up"],
-       [19.1, 22.5, "cap", "next one,\\Ndon't get greedy"],
-       [22.9, 26.3, "cap", "this is literally\\Nwhy i came *back*"]
-     ]},
-    {"id": "commit", "in": 216.0, "out": 232.0, "speed": 1,
-     "captions": [
-       [0.2, 3.5, "cap", "run #1 me\\Ncould *never* lol"],
-       [3.8, 6.8, "cap", "lean feels\\Nso right today"],
-       [7.0, 10.4, "big", "*COMMIT*"],
-       [11.0, 14.6, "cap", "...and *gas* out"]
-     ]},
-    {"id": "finish", "in": 318.0, "out": 331.0, "speed": 1,
-     "captions": [
-       [0.3, 4.0, "cap", "last few bends,\\Nmake em *count*"],
-       [7.6, 10.8, "big", "ONE\\NMORE"],
-       [11.0, 13.0, "cap", "run #2 *done*"],
-       [13.0, 16.0, "big", "RATE MY\\NLINES\\N*1 - 10*"],
-       [13.3, 16.0, "small", "be honest lol"]
+       [0.1, 2.9, "big", "2ND TIME EVER\\NUP *BTIC*"],
+       [3.2, 7.0, "cap", "back to back corners\\Nfor the next 30 sec"],
+       [56.0, 59.0, "big", "RATE MY\\NLINES\\N*1 - 10*"],
+       [56.3, 59.0, "small", "be honest lol"]
      ]}
   ]
 }

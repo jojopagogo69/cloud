@@ -181,7 +181,8 @@ def place(t0, clip):
 
 
 place(0.0, boom(1.1, 0.9))                        # hook slam
-place(segs[1]["start"] - 0.45, whoosh(0.9, 3500, 250, 0.55))  # rewind to the start
+if len(segs) > 1:
+    place(segs[1]["start"] - 0.45, whoosh(0.9, 3500, 250, 0.55))  # rewind to the start
 for s in segs:
     if s["speed"] != 1:
         place(s["start"] - 0.35, whoosh(0.7, 300, 4000, 0.5))           # into fast-forward

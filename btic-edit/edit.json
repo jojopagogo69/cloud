@@ -10,60 +10,20 @@
   "segments": [
     {"id": "hook", "in": 90.0, "out": 94.5, "speed": 1,
      "captions": [
-       [0.15, 2.2, "big", "2ND TIME EVER\\NUP *BTIC*"],
-       [2.25, 4.45, "cap", "ok this time i'm *actually* sending it"]
+       [0.15, 4.4, "big", "2ND TIME EVER\\NUP *BTIC*"]
      ]},
     {"id": "run_a", "in": 0.0, "out": 160.0, "speed": 1,
      "captions": [
-       [0.4, 3.2, "cap", "aight run #2 lets gooo"],
-       [3.4, 7.0, "cap", "first time up here i was\\N*so* lost lol"],
-       [7.2, 10.6, "cap", "this time i kinda know\\Nwhere it goes"],
-       [11.0, 14.0, "cap", "wait this one tightens up"],
-       [14.1, 17.2, "cap", "ok ok we good"],
-       [18.0, 21.8, "cap", "stop death gripping\\Nthe bars bro"],
-       [22.6, 26.4, "cap", "loosen up. breathe"],
-       [27.0, 30.8, "cap", "ok this is actually *so* fun"],
-       [32.5, 36.0, "cap", "straight bit, *breathe*"],
-       [52.0, 55.6, "cap", "pretty sure it gets\\Ntight again soon"],
-       [57.3, 61.8, "cap", "trust the front\\Ntrust the front"],
-       [62.2, 67.7, "cap", "it always grips *more*\\Nthan you think"],
-       [76.0, 79.8, "cap", "ok *this* next part..."],
-       [80.3, 83.6, "cap", "...is my *favourite* bit\\Nof the whole climb"],
-       [84.2, 87.8, "cap", "here we go"],
-       [89.0, 91.6, "big", "LOWER"],
-       [91.7, 94.8, "big", "*EVEN LOWER*"],
-       [96.6, 100.0, "cap", "yo that was *clean*"],
-       [101.0, 104.8, "cap", "eyes up eyes up"],
-       [105.6, 109.0, "cap", "next one, don't get greedy"],
-       [109.4, 112.8, "cap", "this is literally why\\Ni came *back*"],
-       [118.0, 121.5, "cap", "ok i'm *vibing* now"],
-       [129.0, 132.6, "cap", "lowkey lost count\\Nof the corners"],
-       [141.0, 144.6, "cap", "could do this all day ngl"]
+       [80.3, 84.3, "cap", "back to back corners\\Nfor the next 30 sec"]
      ]},
     {"id": "run_b", "in": 168.0, "out": 335.3, "speed": 1,
      "captions": [
-       [0.2, 3.6, "cap", "blind corner, chill"],
-       [3.9, 7.6, "cap", "you never know what's\\Ncoming round these"],
-       [8.0, 11.8, "cap", "nah ride your own pace"],
-       [28.0, 31.5, "cap", "getting *comfy* now"],
-       [39.5, 43.0, "cap", "run #1 me could *never* lol"],
-       [44.0, 47.6, "cap", "lean feels so right today"],
-       [48.6, 52.0, "cap", "arms loose,\\Nnot fighting the bike"],
-       [55.0, 58.4, "big", "*COMMIT*"],
-       [59.5, 63.0, "cap", "hold it..."],
-       [63.4, 67.0, "cap", "...and *gas* out"],
-       [67.6, 70.8, "cap", "this road is *so* good man"],
-       [95.0, 98.5, "cap", "houses here, slow it down"],
-       [99.5, 103.0, "cap", "respect the locals *fr*"],
-       [116.0, 119.5, "cap", "clouds rolling in... uh oh"],
-       [132.0, 135.6, "cap", "last stretch,\\Nlet's *finish* this"],
-       [144.3, 147.8, "cap", "last few bends"],
-       [148.2, 152.0, "cap", "make em *count*"],
-       [157.6, 160.8, "big", "ONE MORE"],
-       [161.4, 165.0, "cap", "and that's run #2 *done*"],
-       [165.2, 167.3, "cap", "better than run 1?\\Nnot even close"],
+       [0.2, 3.9, "cap", "lots of blind corners\\Nthrough here"],
+       [95.0, 98.8, "cap", "buildings at the top,\\Nslowing right down"],
+       [99.5, 103.2, "cap", "dead leaves all over\\Nthe edges here"],
+       [163.3, 167.3, "cap", "end of the climb"],
        [167.3, 171.3, "big", "RATE MY LINES\\N*1 - 10*"],
-       [167.6, 171.3, "small", "be honest lol  •  run #3?"]
+       [167.6, 171.3, "small", "be honest lol"]
      ]}
   ]
 }

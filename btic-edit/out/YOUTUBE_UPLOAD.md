@@ -38,14 +38,14 @@ BTIC, BTIC ride, BTIC onboard, Malaysia motorcycle, Malaysia twisties, Triumph S
 
 **Settings:** Category: Autos & Vehicles. Turn on "Allow automatic chapters". Add an end screen (last 4 s is the "Rate my lines" outro) linking your latest video and a subscribe button.
 
-## Short: `BTIC_run2_SHORT_1080x1920.mp4`
+## Short: `BTIC_run2_SHORT_1080x1920.mp4` (59 s, one continuous take at real speed: the back-to-back corners section)
 
 **Title:** 2nd time ever up BTIC 😤 #shorts #motorcycle
 **Description:** full run's on my channel. rate my lines 1-10 👇 #BTIC #StreetTriple #Malaysia #onboard
 Post the Short 1–2 days **after** the long video and link it to the full video (the "Related video" field), so Shorts viewers flow to the long one.
 
 ## Before you post: check these
-- **Captions are your inner monologue as I imagined it from the footage** (e.g. "first time up here i was so lost lol"). Edit any line that isn't true to your experience in `edit.json` / `short.json` and re-run `python3 build.py` (or `python3 build.py --config=short.json`).
+- **Captions are minimal**: only road/riding facts (back-to-back corners, blind corners, slowing for the buildings, leaves on the edges, end of the climb) plus the title and the "rate my lines" end card. Edit `edit.json` / `short.json` to change any of them.
 - **Removed:** the overtake of the white SUV across the double solid line just before a blind corner (raw 2:40–2:48, so there's one jump cut at 2:44). Showing it invites reports and "rider is a danger" comments, and the car's plate is readable. Tell me if you want it back in (with the plate blurred).
 - **Your riding buddy's plate** is readable at the very start (0:04–0:07 of the long video). Fine if they're OK with it.
 - **Chapter times** above match the long edit. Double-check them after upload.
